@@ -71,4 +71,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/anushkadeshpande/leetcode-scratchpad/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/anushkadeshpande/leetcode-scratchpad/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/anushkadeshpande/leetcode-scratchpad/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
